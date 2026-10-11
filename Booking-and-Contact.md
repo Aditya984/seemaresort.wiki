@@ -1,0 +1,5 @@
+- The booking form builds a WhatsApp message or an email. No data is stored.
+- WhatsApp number and email are constants near the top of the script in index.html: WHATSAPP_NUMBER and RESORT_EMAIL.
+- Phones: +91 75594 11323, +91 77458 52323 (8 AM to 10 PM daily)
+- Email: contact@seemaresort.in
+- If a number or the email changes, also update the tel: links, the schema block in the head, and the footer.
